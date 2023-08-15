@@ -50,3 +50,29 @@ heroicons.com
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/b90be276-6199-4689-baa0-8c42c3e9ff1f)
 
 ### Visual Hierarchy
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/bee65218-ecb7-454d-b65c-4515974a0cbb)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/bec13b96-4845-418b-bf4e-0cb6cc69c3b5)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/f27cc201-b0e2-4916-b888-03cf188d0cd2)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/fa95db77-5eac-4037-b64b-838c845c58bf)
+
+### User Experience (UX)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/d2c9c8ad-4583-4bdb-981b-9cc441dc6bd5)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/63e8d905-b0e9-48cb-a92d-882db3e2c987)
+
+### Framework
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/ae2ae22c-7136-43d6-9e49-6a31daf96d2d)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/d1ba9643-e555-4c32-95bb-51009a7c0a68)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/9444c172-3468-4d19-8a90-8c5259934a10)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/989f30da-9299-4818-88b3-ea25f7ecf33f)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/858177a8-09ac-48a3-acbb-e2960e9bf4cd)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/6f2a2e1a-845d-4c40-8281-490d0bc2b5d6)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/8be63e40-e65d-4c86-a93d-5962f7d47c6e)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/567fe1c1-12dc-456c-9246-ae744c803429)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/6bc3c710-d8a3-48bf-96a0-2438ce9bf47b)
+
+### Inspiration
+* land-book.com
+* onepagelove.com
+* awwwards.com
+* screenlane.com
+
