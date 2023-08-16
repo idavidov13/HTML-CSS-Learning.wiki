@@ -7,8 +7,8 @@ Welcome to the HTML-CSS-Learning wiki!
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/ec7d6c70-2948-4919-8126-78505efccdb0)
 
 ### Typography
-fonts.google.com
-type-scale.com
+* fonts.google.com
+* type-scale.com
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/1b9222ed-7f60-4272-a43a-7c7a4881fcb9)
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/ada6e57b-e795-40dd-a4c6-c4395d4d6345)
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/7a9f5ea4-b11b-400b-9195-7f5f6a546e8f)
@@ -18,8 +18,8 @@ type-scale.com
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/ad75f35f-1578-42dd-bf1d-b501bbdf83e8)
 
 ### Colors
-https://yeun.github.io/open-color/
-coolors.co
+* https://yeun.github.io/open-color/
+* coolors.co
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/ca02a3bf-dcd8-44a5-aa01-521515161074)
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/4f8bdc12-6382-4268-ab90-b71997399936)
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/f8839e87-2f9a-4213-bb63-2c993c73512b)
@@ -32,7 +32,7 @@ coolors.co
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/cb54ce40-1a04-43a1-b544-4421ce836127)
 
 ### Icons
-heroicons.com
+* heroicons.com
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/44d16167-41d9-4048-8241-0109ea47475c)
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/0ab65f1a-5283-434e-addb-c5444138ea5f)
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/01ebdb19-fb99-4e99-a33a-7e6a786bc073)
