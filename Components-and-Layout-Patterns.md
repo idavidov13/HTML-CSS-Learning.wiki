@@ -27,4 +27,20 @@
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/068bb224-f9cc-4a9a-a099-364eae334d0b)
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/f6623543-b4ac-44fc-a4cd-fe326db95119)
 ![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/605db31f-e701-44fb-9606-e69e431cd262)
+### Layout
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/172641c3-e999-494b-8fd0-bee12104a201)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/c9518991-dbd6-4508-a311-0f3cd833a2e1)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/0e08718e-2b45-4e3a-93e9-0ecaf545287b)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/24961d63-382f-42ee-9e7d-77a40a8e6f8a)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/256b4b9e-7129-451e-a97f-05465e3b4853)
+###  Patterns
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/068d8a9b-2449-4fa1-b28a-41be6badded9)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/da6d21d6-62e7-4209-93ce-2441a0f32942)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/d23cfde8-95e7-4da4-ac86-df2b82f508fb)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/d132466f-5a45-4102-88ee-a4c3808fcf25)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/2aec5a7b-ecf5-49ec-bd26-246b3e53ac2f)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/9a738435-7a86-4c56-8678-2884272dda46)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/5bef401e-534f-4ddd-9e24-2573f9ea6afd)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/a67b19fa-7622-45ed-8abe-beb9e0bd475b)
+![image](https://github.com/idavidov13/HTML-CSS-Learning/assets/118520300/de8b3308-8394-451e-a949-b04d20bed068)
 
